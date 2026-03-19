@@ -1,0 +1,14 @@
+{
+  "name": "@berkeleyvis/final-project-midterm-presentation-spring-2026-ari",
+  "main": "14df3e46f37094b6@41.js",
+  "version": "41.0.0",
+  "homepage": "https://observablehq.com/@berkeleyvis/final-project-midterm-presentation-spring-2026-ari",
+  "author": {
+    "name": "Berkeley MIDS W209 Information Visualization Course",
+    "url": "https://observablehq.com/@berkeleyvis"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
