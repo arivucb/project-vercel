@@ -66,3 +66,5 @@ Thumbs.db
 
 # Misc
 .vscode-test/
+
+#random to make vercel deploy
